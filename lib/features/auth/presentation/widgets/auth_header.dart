@@ -1,0 +1,3 @@
+class AuthHeader {
+  const AuthHeader();
+}
